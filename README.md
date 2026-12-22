@@ -1,49 +1,39 @@
 # Samed Kılıç
 
-**Software Engineer · Kocaeli, Türkiye**
+**Software Engineer · Data & AI · LLM Applications · RAG**
 
-I build data-intensive backend systems and full-stack web applications.
----
+I build LLM features into production systems, on top of 5 years of backend, data, and cloud engineering. Based in Kocaeli, Türkiye.
 
 ## Current Focus
 
-- Backend services and data pipelines for a Continuous Threat Exposure Management platform indexing.
-- Operating large-scale data infrastructure: **Apache Airflow / Cloud Composer, Kafka, RabbitMQ, MongoDB clusters, Elasticsearch** indices running on **GCP**.
-- Daily work with modern LLM coding agents — **Claude (API + Claude Code), Gemini, GLM-5** — and **n8n** for workflow automation.
-
----
+- **LLM applications in production:** an internal monitoring platform with a Rust backend that uses Claude on Google Vertex AI to help engineers triage alerts.
+- **Retrieval and tooling:** BM25 retrieval to ground model answers, and a custom MCP server for AI clients.
+- **Data infrastructure on GCP:** Airflow / Cloud Composer, Kafka, RabbitMQ, MongoDB, and Elasticsearch behind an internet-scale cybersecurity platform.
 
 ## Tech Stack
 
 | Area | Tools |
 |---|---|
-| **Languages** | Python · JavaScript · TypeScript · Java · C · SQL |
-| **Backend** | FastAPI · Starlette · Django · Flask · Node.js (Express) · Spring |
-| **Frontend** | React · React Native · Tailwind · Bootstrap |
-| **Data Stores** | MongoDB (aggregation) · PostgreSQL · MySQL · Elasticsearch / OpenSearch · Redis · DynamoDB |
-| **Streaming & Queues** | Apache Kafka · RabbitMQ |
-| **GCP** | Cloud Run · Cloud Storage · GKE · Compute Engine · Cloud Composer (Airflow) · BigQuery |
-| **AWS** | EC2 · Lambda · S3 · DynamoDB · CloudWatch · Redshift · SES · Cognito |
-| **Observability** | Grafana · Prometheus · Sentry |
-| **AI & Automation** | Claude (API + Claude Code) · Gemini · GLM-5 · n8n |
-| **Tooling** | Git/Bitbucket · DataGrip · Docker · Linux · Agile/Scrum |
+| **AI / LLM** | Claude · Vertex AI · MCP · RAG (BM25, embeddings, vector search) · Claude Code · Gemini · n8n |
+| **Languages** | Python · Rust · SQL · TypeScript · JavaScript · Java · C |
+| **Backend** | FastAPI · Starlette · Django · Flask · Node.js (Express) |
+| **Data** | Kafka · RabbitMQ · Airflow · Spark · MongoDB · PostgreSQL · Elasticsearch / OpenSearch · Redis · BigQuery |
+| **Cloud** | GCP (GKE, Cloud Run, Compute Engine, Cloud Composer) · AWS (Lambda, EC2, S3, DynamoDB, Cognito) |
+| **Delivery** | Docker · Kubernetes · GitHub Actions · Grafana · Prometheus · Sentry |
+| **Frontend** | React · React Native |
 
----
+## Experience
 
-## Background
+**Software Engineer · Deepinfo** (2025 – Present)  
+LLM integration, backend services, and data pipelines for a cybersecurity platform.
 
-- **Software Engineer · Deepinfo** *(2025 – Present)*
-  Backend services and data pipelines for an internet-scale cybersecurity platform.
+**Full Stack Developer · ScribeUp** (2021 – 2025)  
+Subscription management product that grew from a consumer app into a B2B platform for banks. Worked on the AWS runtime, the bank integration layer, and CI/CD.
 
-- **Full Stack Developer · ScribeUp** *(2021 – 2025)*
-  Subscription-management product that pivoted from a consumer-facing app (Flask + React + Chrome extension over Stripe) to a B2B platform embedded inside bank partners' customer dashboards.
-
-- **B.Sc. Computer Engineering · Kocaeli University** *(2018 – 2022)*
-  Graduation project: a travel-recommendation engine combining user-liked locations with image similarity and Google BERT — Python/Flask for embeddings, Java/Spring for the API layer, React on the frontend.
-
----
+**B.Sc. Computer Engineering · Kocaeli University** (2018 – 2022)  
+Graduation project: a travel recommendation system using BERT embeddings and image similarity (Python/Flask, Java/Spring, React).
 
 ## Reach Me
 
-- LinkedIn — [linkedin.com/in/abdussamedkilic](https://linkedin.com/in/abdussamedkilic)
-- Email — abdussamedkilic24@gmail.com
+- LinkedIn: [linkedin.com/in/abdussamedkilic](https://linkedin.com/in/abdussamedkilic)
+- Email: [abdussamedkilic24@gmail.com](mailto:abdussamedkilic24@gmail.com)
