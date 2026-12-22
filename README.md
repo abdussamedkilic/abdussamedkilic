@@ -14,7 +14,7 @@ I build LLM features into production systems, on top of 5 years of backend, data
 
 | Area | Tools |
 |---|---|
-| **AI / LLM** | Claude · Vertex AI · MCP · RAG (BM25, embeddings, vector search) · Claude Code · Gemini · n8n |
+| **AI / LLM** | LLM integration (Claude on Vertex AI) · RAG (BM25, embeddings, vector search) · MCP servers · n8n |
 | **Languages** | Python · Rust · SQL · TypeScript · JavaScript · Java · C |
 | **Backend** | FastAPI · Starlette · Django · Flask · Node.js (Express) |
 | **Data** | Kafka · RabbitMQ · Airflow · Spark · MongoDB · PostgreSQL · Elasticsearch / OpenSearch · Redis · BigQuery |
